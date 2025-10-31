@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient( #e8f4f4 20%, #e8f4f4 100%);
+}
+main {
+    display: flex;
+    position: relative;
+    width: 100%;
+}
+
+.menu {
+    width: 25%;
+    height: 100%;
+    background-color: #425c5a;
+    border-radius: 20px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.perfilG{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 3px solid #d4a855;
+}
+.nombre{
+    font-size: 16px;
+    margin: 4px 0px;
+}
+
+.correo{
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+}
+.lista {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 7px 0px;
+}
+li {
+  display: flex;
+  align-items: center;
+  gap: 8px; 
+  font-size: 12px;
+}
+li:hover {
+  background-color: white;
+  color: black;
+  border-bottom-right-radius: 25px;
+  border-top-right-radius:30px;
+}
+.icon{
+    width: 20px;
+    height: 20px;
+    color: #d4a855;
+}
+.imgAvion{
+    width: 20px;
+    height: 20px;
+}
+.imgMapa{
+    width: 180px;
+    height: auto;
+}
+.op{
+    margin-top: 15px;
+}
+.usersActivos{
+    color: #d4a855;
+    font-size: 12px;
+    font-weight: 500;
+}
+.imgUsuariosG{
+    width: 200px;
+    height: auto;
+}
+.cuerpo{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.espacioCard{
+    display: flex;
+    width: 100%;
+    
+}
+.card{
+    flex: 1;
+    height: 80px;
+    display: flex;
+    margin: 10px;
+    border-radius: 20px;
+    position: relative;
+}
+.amarilla1{
+    background-color: #d4a855;
+    margin-left: 0px;
+}
+.verde1{
+    background-color: #425c5a;
+    
+}
+.verde2{
+    background-color: #425c5a;
+}
+.mapitaCard{
+    width: 140px;
+    height: auto;
+    position: absolute;
+    right: 0;
+    border-radius: 20px;
+}
+.textoCard{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    margin:  0px 20px;
+    color: white;
+}
+.txtCard, .tituloCard{
+    margin-top: 10px;
+}
+.tituloCard{
+    font-size: 12px;
+}
+.cardtabla{
+    width: 64%;
+    height: 250px;
+    background-color: white;
+    border-radius: 20px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.tablaCard{
+    position: relative;
+}
+.tablec{
+    color:#778a85;
+    font-size: 15px;
+}
+.mini{
+    color: #778a85;
+    font-size: 11px;
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+    color: #555;
+    position: relative;
+    margin: 0px 20px;
+}
+th, td {
+    padding: 15px 0;
+    text-align: left;
+    font-size: 10px;
+    border-bottom: 1px solid #eee;
+}
+thead th {
+    color: #999;
+    border-bottom: 1px solid #eee;
+}
+.miembro {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.perfilCH{
+    width: 40px;
+    height: 40px;
+}
+.circulito {
+
+    background-color: #f1b74c;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 50%;
+    font-weight: 500;
+    font-size: 12px;
+    display: inline-block;
+}
+.graficaBarras{
+    width: 31%;
+    height: 250px;
+    background-color: white;
+    border-radius: 20px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.graficaCircular{
+    width: 40%;
+    height: 250px;
+    background-color: white;
+    border-radius: 20px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.graficaCiclos{
+    width: 55%;
+    height: 250px;
+    background-color: white;
+    border-radius: 20px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.tituloGrap{
+    color:#778a85;
+    font-size: 15px;
+    display: flex;
+    align-items: left;
+}
+.contGrapB{
+    width: 80%;
+    height: auto;
+    display: flex;
+
+}
+.contGrapC{
+    width: 40%;
+    height: auto;
+    display: flex;
+
+}
+.contGrapH{
+    display: flex;
+    justify-items: center;
+    width: 60%;
+}
